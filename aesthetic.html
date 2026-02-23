@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Aesthetic - Walls by Mariam</title>
+
+<style>
+body {
+background-color: #ffd6e7;
+font-family: Arial;
+text-align: center;
+}
+
+h2 {
+margin-top: 30px;
+}
+
+.gallery {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+gap: 20px;
+padding: 40px;
+max-width: 1000px;
+margin: auto;
+}
+
+img {
+width: 100%;
+border-radius: 15px;
+cursor: pointer;
+transition: 0.3s;
+}
+
+img:hover {
+transform: scale(1.05);
+}
+
+.back-btn {
+margin-top: 20px;
+display: inline-block;
+padding: 10px 20px;
+background: white;
+border-radius: 20px;
+text-decoration: none;
+color: black;
+}
+</style>
+</head>
+
+<body>
+
+<h2>Aesthetic Wallpapers</h2>
+
+<div class="gallery">
+<img src="images/aesthetic/aesthetic1.jpg" onclick="openPreview(this.src)">
+<img src="images/aesthetic/aesthetic2.jpg" onclick="openPreview(this.src)">
+<img src="images/aesthetic/aesthetic3.jpg" onclick="openPreview(this.src)">
+<img src="images/aesthetic/aesthetic4.jpg" onclick="openPreview(this.src)">
+<img src="images/aesthetic/aesthetic5.jpg" onclick="openPreview(this.src)">
+<img src="images/aesthetic/aesthetic6.jpg" onclick="openPreview(this.src)">
+<img src="images/aesthetic/aesthetic7.jpg" onclick="openPreview(this.src)">
+<img src="images/aesthetic/aesthetic8.jpg" onclick="openPreview(this.src)">
+<img src="images/aesthetic/aesthetic9.jpg" onclick="openPreview(this.src)">
+<img src="images/aesthetic/aesthetic10.jpg" onclick="openPreview(this.src)">
+</div>
+
+<a class="back-btn" href="index.html">Back to Home</a>
+
+<script>
+function openPreview(src) {
+window.location.href = "preview.html?img=" + encodeURIComponent(src);
+}
+</script>
+
+</body>
+</html>

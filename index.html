@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Walls by Mariam</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    background-color: #ffd6e7;
+    font-family: 'Poppins', sans-serif;
+    text-align: center;
+}
+
+h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 70px;
+    margin-top: 40px;
+}
+
+.description {
+    max-width: 600px;
+    margin: 10px auto 30px;
+    font-size: 18px;
+}
+
+.search-bar input {
+    padding: 12px;
+    width: 250px;
+    border-radius: 25px;
+    border: none;
+    outline: none;
+}
+
+.categories {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 25px;
+    padding: 40px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.category {
+    background: white;
+    padding: 40px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.category:hover {
+    transform: scale(1.05);
+}
+
+footer {
+    margin: 40px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Walls by Mariam</h1>
+
+<p class="description">
+Welcome to Walls by Mariam 💕  
+A curated collection of aesthetic, anime, retro, nature, cartoon, and pattern wallpapers.  
+Find your perfect vibe and download your favorites instantly.
+</p>
+
+<div class="search-bar">
+<input type="text" id="searchInput" placeholder="Search categories..." onkeyup="searchCategories()">
+</div>
+
+<div class="categories" id="categoryList">
+<div class="category">Aesthetic</div>
+<div class="category">Nature</div>
+<div class="category">Retro</div>
+<div class="category">Anime</div>
+<div class="category">Cartoons</div>
+<div class="category">Patterns</div>
+</div>
+
+<footer>
+© 2026 Walls by Mariam | Curated with love 💗
+</footer>
+
+<script>
+const categoryLinks = {
+"Aesthetic": "aesthetic.html",
+"Nature": "nature.html",
+"Retro": "retro.html",
+"Anime": "anime.html",
+"Cartoons": "cartoons.html",
+"Patterns": "patterns.html"
+};
+
+document.querySelectorAll(".category").forEach(cat => {
+cat.onclick = function() {
+window.location.href = categoryLinks[this.textContent];
+}
+});
+
+function searchCategories() {
+let input = document.getElementById("searchInput").value.toLowerCase();
+let categories = document.querySelectorAll(".category");
+
+categories.forEach(cat => {
+if (cat.textContent.toLowerCase().includes(input)) {
+cat.style.display = "block";
+} else {
+cat.style.display = "none";
+}
+});
+}
+</script>
+
+</body>
+</html>

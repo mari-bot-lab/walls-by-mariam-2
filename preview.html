@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Preview - Walls by Mariam</title>
+
+<style>
+body {
+background-color: #ffd6e7;
+text-align: center;
+font-family: Arial;
+}
+
+img {
+max-width: 60%;
+border-radius: 20px;
+margin-top: 40px;
+}
+
+.download-btn {
+display: inline-block;
+margin-top: 20px;
+padding: 12px 25px;
+background: white;
+border-radius: 30px;
+text-decoration: none;
+color: black;
+font-weight: bold;
+}
+
+.back-btn {
+display: block;
+margin-top: 20px;
+text-decoration: none;
+}
+</style>
+</head>
+
+<body>
+
+<img id="previewImage">
+
+<br>
+<a id="downloadBtn" class="download-btn" download>Download</a>
+<a class="back-btn" href="index.html">Back to Home</a>
+
+<script>
+const params = new URLSearchParams(window.location.search);
+const imgSrc = params.get("img");
+
+document.getElementById("previewImage").src = imgSrc;
+document.getElementById("downloadBtn").href = imgSrc;
+</script>
+
+</body>
+</html>
